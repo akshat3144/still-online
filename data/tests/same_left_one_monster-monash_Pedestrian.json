@@ -1,0 +1,1 @@
+[{"id": "monster-monash/Pedestrian", "type": "csv", "own_files": 2, "copy_files": 1, "file": "Pedestrian_X.csv", "mb": 48.6, "rows": 100, "rows_found": 0.0, "values_covered": 0.0, "compared_with": 189621, "copy_files_read": 1, "examples": ["default/test/0000.parquet"], "s": 17}]

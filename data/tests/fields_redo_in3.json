@@ -1,0 +1,1 @@
+[["hltcoe/megawika", "data/af/af-00000-of-00005.jsonl", ["af/af/0000.parquet"], "marked partial"], ["BlackSamorez/2ch_b_dialogues", "dialogues.jsonl", ["dialogues/train/0000.parquet"], "unmarked"], ["wmt/wikititles", "data/v3/wikititles-v3.bn-hi.tsv.gz", ["bn-hi/train/0000.parquet"], "unmarked"]]

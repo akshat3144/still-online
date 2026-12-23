@@ -1,0 +1,1 @@
+[{"id": "RAR-b/winogrande", "type": "json", "own_files": 2, "copy_files": 1, "file": "corpus.jsonl", "mb": 0.4, "rows": 100, "rows_found": 0.0, "values_covered": 0.0, "compared_with": 1267, "copy_files_read": 1, "examples": ["default/test/0000.parquet"], "s": 21}]

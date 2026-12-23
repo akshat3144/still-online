@@ -1,0 +1,1 @@
+[{"id": "oooriii/solr_fine_tunning_ca", "type": "csv", "own_files": 11, "copy_files": 3, "file": "dataset_2.tsv", "mb": 3.4, "rows": 100, "rows_found": 1.0, "values_covered": 1.0, "compared_with": 215527, "copy_files_read": 2, "examples": ["default/test/0000.parquet", "default/train/0000.parquet"], "s": 33}]

@@ -1,0 +1,1 @@
+[{"id": "vesteinn/sosialurin-faroese-ner", "type": "text", "own_files": 1, "copy_files": 1, "file": "sosialurin.faroese.ner.train.txt", "mb": 1.0, "rows": 100, "rows_found": 0.0, "values_covered": 0.0, "compared_with": 5597, "copy_files_read": 1, "examples": ["sosialurin-faroese-ner/train/0000.parquet"], "s": 31}]

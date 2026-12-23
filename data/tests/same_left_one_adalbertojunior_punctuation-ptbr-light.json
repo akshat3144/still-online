@@ -1,0 +1,1 @@
+[{"id": "adalbertojunior/punctuation-ptbr-light", "type": "text", "own_files": 3, "copy_files": 3, "file": "test.txt", "mb": 0.4, "rows": 100, "rows_found": 0.0, "values_covered": 0.0, "compared_with": 99960, "copy_files_read": 3, "examples": ["punctuation-ptbr-light/test/0000.parquet", "punctuation-ptbr-light/train/0000.parquet"], "s": 129}]

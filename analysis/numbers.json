@@ -1,0 +1,2327 @@
+{
+ "restricted_checked": {
+  "without label": [
+   146,
+   2
+  ],
+  "with label": [
+   478,
+   0
+  ]
+ },
+ "pop": {
+  "all": 422763,
+  "untagged": 93209,
+  "labelled": 329554,
+  "all_by_year": {
+   "2022": 15672,
+   "2023": 68795,
+   "2024": 173336,
+   "2025": 164960
+  }
+ },
+ "est": {
+  "total": 6239.031839196668,
+  "lo": 5571.097178897765,
+  "hi": 7230.838127070558,
+  "unlabelled": [
+   5426.5599999999995,
+   4725.938473743681,
+   6347.917079427747
+  ],
+  "labelled": [
+   812.4718391966687,
+   704.1115101341226,
+   1057.847649664669
+  ],
+  "labelled_drawn": 12000,
+  "labelled_checked": 11999,
+  "labelled_scripts": 159,
+  "labelled_by_year": {
+   "2022": [
+    10198,
+    2633,
+    142
+   ],
+   "2023": [
+    48606,
+    3148,
+    17
+   ],
+   "2024": [
+    133674,
+    3054,
+    0
+   ],
+   "2025": [
+    137076,
+    3164,
+    0
+   ]
+  },
+  "share_of_all": 1.4757752781574234,
+  "by_year": {
+   "2022": {
+    "untagged": 5474,
+    "checked": 650,
+    "script": 191,
+    "labelled": 10198,
+    "labelled_checked": 2633,
+    "labelled_script": 142,
+    "est": 2158.5009331268807,
+    "range": [
+     1955.2340248748378,
+     2376.5130607536285
+    ]
+   },
+   "2023": {
+    "untagged": 20189,
+    "checked": 650,
+    "script": 60,
+    "labelled": 48606,
+    "labelled_checked": 3148,
+    "labelled_script": 17,
+    "est": 2126.084752223634,
+    "range": [
+     1695.094394516413,
+     2638.4241417620556
+    ]
+   },
+   "2024": {
+    "untagged": 39662,
+    "checked": 650,
+    "script": 25,
+    "labelled": 133674,
+    "labelled_checked": 3054,
+    "labelled_script": 0,
+    "est": 1525.4615384615386,
+    "range": [
+     1039.7821580957616,
+     2215.654960302089
+    ]
+   },
+   "2025": {
+    "untagged": 27884,
+    "checked": 650,
+    "script": 10,
+    "labelled": 137076,
+    "labelled_checked": 3164,
+    "labelled_script": 0,
+    "est": 428.9846153846154,
+    "range": [
+     237.0391192707086,
+     782.8199779201749
+    ]
+   }
+  }
+ },
+ "random_both": {
+  "counts": {
+   "ten": [
+    15,
+    48
+   ],
+   "fewer": [
+    258,
+    1873
+   ]
+  },
+  "ten": [
+   19.696,
+   8.349,
+   34.396
+  ],
+  "fewer": [
+   5.655,
+   4.657,
+   6.734
+  ],
+  "ratio": [
+   5.414,
+   1.4,
+   15.509
+  ]
+ },
+ "random_languages": {
+  "ten": [
+   14,
+   21
+  ],
+  "fewer": [
+   133,
+   335
+  ],
+  "ratio": [
+   4.54,
+   1.2,
+   17.11
+  ]
+ },
+ "use": {
+  "10": 90.0,
+  "100": 50.0,
+  "1000": 12.8,
+  "median_broken": 99,
+  "median_other": 10,
+  "by_year": {
+   "2022": [
+    221,
+    7
+   ],
+   "2023": [
+    66.5,
+    10
+   ],
+   "2024": [
+    92,
+    12
+   ],
+   "2025": [
+    28.5,
+    9
+   ]
+  }
+ },
+ "fix_requests": {
+  "looked_up": 178,
+  "with_proposal": 42,
+  "open": 32,
+  "script_still_there": 10,
+  "median_days": 605.0,
+  "over_year": 34,
+  "samples": 4,
+  "partial": 5
+ },
+ "named_files": {
+  "datasets": 23,
+  "named": 415329,
+  "incomplete": [
+   "JCorners/results",
+   "LLVM-AD/maplm_v1_5",
+   "MMInstruction/M3IT",
+   "TempoFunk/small",
+   "fsicoli/common_voice_15_0",
+   "fsicoli/common_voice_16_0"
+  ]
+ },
+ "media_back": {
+  "datasets": 30,
+  "rows": 183104,
+  "incomplete": {
+   "LLVM-AD/maplm_v1_5": [
+    30744,
+    42144
+   ]
+  }
+ },
+ "author_check": {
+  "copies_read": [
+   30,
+   30,
+   1.0
+  ],
+  "copies_automatic": [
+   10,
+   10,
+   null
+  ],
+  "comparisons": [
+   9,
+   10
+  ],
+  "own_files": [
+   49,
+   50
+  ],
+  "own_files_moved_later": 3,
+  "own_files_unsure_moved": 1,
+  "relevant": [
+   45,
+   50,
+   0.79
+  ],
+  "relevant_author": 30,
+  "relevant_model": 33,
+  "broke": [
+   25,
+   29,
+   0.81
+  ],
+  "response": [
+   29,
+   29,
+   1.0
+  ]
+ },
+ "readme_links": {
+  "datasets": 187,
+  "named": 96,
+  "empty": 32
+ },
+ "top": {
+  "n": 10000,
+  "hidden": 4,
+  "untagged": 3795,
+  "controls": 600,
+  "stranded": 182,
+  "share": [
+   1.82,
+   1.575898252601672,
+   2.101105189755912
+  ],
+  "downloads": 7147035,
+  "all_downloads": 406578922,
+  "created": {
+   "2022": 80,
+   "2023": 68,
+   "2024": 23,
+   "2025": 9,
+   "2026": 2
+  },
+  "old": 155,
+  "likes": 12007
+ },
+ "service": {
+  "testable": 7994,
+  "fail": 961,
+  "causes": {
+   "no files the library can read": 598,
+   "loading script removed": 162,
+   "mixed file formats": 155,
+   "other load error": 44,
+   "faulty configuration or splits": 2
+  },
+  "not_testable": {
+   "~viewer switched off": 292,
+   "~restricted": 1667,
+   "~service crashed or timed out": 26,
+   "~service not ready": 20,
+   "~gone or renamed": 1
+  }
+ },
+ "real": {
+  "popular": {
+   "script error": 178,
+   "restricted": 4
+  },
+  "whole_hub_tested": 443,
+  "whole_hub_failed": 443,
+  "different": 607,
+  "wider": {
+   "script error": 284
+  },
+  "controls": {
+   "opens": 33
+  }
+ },
+ "groups": {
+  "English only": [
+   68,
+   2337,
+   2.9,
+   2.3,
+   3.7
+  ],
+  "One other language": [
+   6,
+   291,
+   2.1,
+   0.9,
+   4.4
+  ],
+  "2-9 languages": [
+   10,
+   440,
+   2.3,
+   1.2,
+   4.1
+  ],
+  "10 or more": [
+   31,
+   202,
+   15.3,
+   11.0,
+   21.0
+  ],
+  "No language tag": [
+   63,
+   5061,
+   1.2,
+   1.0,
+   1.6
+  ]
+ },
+ "langs": {
+  "en": [
+   107,
+   2921,
+   3.7,
+   3.0,
+   4.4
+  ],
+  "zh": [
+   34,
+   466,
+   7.3,
+   5.3,
+   10.0
+  ],
+  "es": [
+   33,
+   266,
+   12.4,
+   9.0,
+   16.9
+  ],
+  "fr": [
+   33,
+   241,
+   13.7,
+   9.9,
+   18.6
+  ],
+  "hi": [
+   24,
+   162,
+   14.8,
+   10.2,
+   21.1
+  ],
+  "bn": [
+   21,
+   130,
+   16.2,
+   10.8,
+   23.4
+  ],
+  "ta": [
+   18,
+   103,
+   17.5,
+   11.3,
+   25.9
+  ],
+  "te": [
+   14,
+   104,
+   13.5,
+   8.2,
+   21.3
+  ],
+  "mr": [
+   16,
+   101,
+   15.8,
+   10.0,
+   24.2
+  ],
+  "ml": [
+   16,
+   93,
+   17.2,
+   10.9,
+   26.1
+  ],
+  "ur": [
+   18,
+   105,
+   17.1,
+   11.1,
+   25.5
+  ],
+  "pa": [
+   10,
+   72,
+   13.9,
+   7.7,
+   23.7
+  ],
+  "gu": [
+   11,
+   81,
+   13.6,
+   7.8,
+   22.7
+  ],
+  "as": [
+   14,
+   63,
+   22.2,
+   13.7,
+   33.9
+  ],
+  "or": [
+   14,
+   66,
+   21.2,
+   13.1,
+   32.5
+  ],
+  "ne": [
+   13,
+   82,
+   15.9,
+   9.5,
+   25.3
+  ],
+  "sw": [
+   20,
+   95,
+   21.1,
+   14.1,
+   30.3
+  ],
+  "yo": [
+   15,
+   68,
+   22.1,
+   13.8,
+   33.3
+  ],
+  "ha": [
+   10,
+   60,
+   16.7,
+   9.3,
+   28.0
+  ],
+  "ig": [
+   13,
+   57,
+   22.8,
+   13.8,
+   35.2
+  ],
+  "am": [
+   10,
+   66,
+   15.2,
+   8.4,
+   25.7
+  ]
+ },
+ "langs_all": {
+  "en": {
+   "name": "English",
+   "n": 2921,
+   "stranded": 107,
+   "share": 3.6631290653885658,
+   "in_collections": 5.648750427935639,
+   "resource_class": 5
+  },
+  "zh": {
+   "name": "Chinese",
+   "n": 466,
+   "stranded": 34,
+   "share": 7.296137339055794,
+   "in_collections": 30.686695278969957,
+   "resource_class": 5
+  },
+  "ja": {
+   "name": "Japanese",
+   "n": 204,
+   "stranded": 23,
+   "share": 11.27450980392157,
+   "in_collections": 64.2156862745098,
+   "resource_class": 5
+  },
+  "ar": {
+   "name": "Arabic",
+   "n": 195,
+   "stranded": 27,
+   "share": 13.846153846153847,
+   "in_collections": 72.82051282051282,
+   "resource_class": 5
+  },
+  "az": {
+   "name": "Azerbaijani",
+   "n": 67,
+   "stranded": 14,
+   "share": 20.895522388059703,
+   "in_collections": 98.50746268656717,
+   "resource_class": 1
+  },
+  "bg": {
+   "name": "Bulgarian",
+   "n": 99,
+   "stranded": 16,
+   "share": 16.161616161616163,
+   "in_collections": 100.0,
+   "resource_class": 3
+  },
+  "bn": {
+   "name": "Bengali",
+   "n": 130,
+   "stranded": 21,
+   "share": 16.153846153846153,
+   "in_collections": 93.84615384615384,
+   "resource_class": 3
+  },
+  "ca": {
+   "name": "Catalan",
+   "n": 90,
+   "stranded": 17,
+   "share": 18.88888888888889,
+   "in_collections": 97.77777777777777,
+   "resource_class": 4
+  },
+  "cs": {
+   "name": "Czech",
+   "n": 117,
+   "stranded": 21,
+   "share": 17.94871794871795,
+   "in_collections": 94.01709401709402,
+   "resource_class": 4
+  },
+  "da": {
+   "name": "Danish",
+   "n": 109,
+   "stranded": 18,
+   "share": 16.513761467889907,
+   "in_collections": 89.90825688073394,
+   "resource_class": 3
+  },
+  "de": {
+   "name": "German",
+   "n": 230,
+   "stranded": 27,
+   "share": 11.73913043478261,
+   "in_collections": 69.56521739130434,
+   "resource_class": 5
+  },
+  "el": {
+   "name": "Modern Greek",
+   "n": 116,
+   "stranded": 19,
+   "share": 16.379310344827587,
+   "in_collections": 95.6896551724138,
+   "resource_class": 3
+  },
+  "es": {
+   "name": "Spanish",
+   "n": 266,
+   "stranded": 33,
+   "share": 12.406015037593985,
+   "in_collections": 63.909774436090224,
+   "resource_class": 5
+  },
+  "et": {
+   "name": "Estonian",
+   "n": 87,
+   "stranded": 19,
+   "share": 21.839080459770116,
+   "in_collections": 100.0,
+   "resource_class": 3
+  },
+  "fa": {
+   "name": "Persian",
+   "n": 107,
+   "stranded": 17,
+   "share": 15.88785046728972,
+   "in_collections": 95.32710280373831,
+   "resource_class": 4
+  },
+  "fi": {
+   "name": "Finnish",
+   "n": 123,
+   "stranded": 22,
+   "share": 17.88617886178862,
+   "in_collections": 97.5609756097561,
+   "resource_class": 4
+  },
+  "fr": {
+   "name": "French",
+   "n": 241,
+   "stranded": 33,
+   "share": 13.692946058091286,
+   "in_collections": 70.95435684647303,
+   "resource_class": 5
+  },
+  "gl": {
+   "name": "Galician",
+   "n": 66,
+   "stranded": 11,
+   "share": 16.666666666666668,
+   "in_collections": 100.0,
+   "resource_class": 3
+  },
+  "he": {
+   "name": "Hebrew",
+   "n": 83,
+   "stranded": 14,
+   "share": 16.867469879518072,
+   "in_collections": 95.18072289156626,
+   "resource_class": 3
+  },
+  "hi": {
+   "name": "Hindi",
+   "n": 162,
+   "stranded": 24,
+   "share": 14.814814814814815,
+   "in_collections": 83.95061728395062,
+   "resource_class": 4
+  },
+  "hr": {
+   "name": "Croatian",
+   "n": 80,
+   "stranded": 14,
+   "share": 17.5,
+   "in_collections": 97.5,
+   "resource_class": 4
+  },
+  "hu": {
+   "name": "Hungarian",
+   "n": 107,
+   "stranded": 17,
+   "share": 15.88785046728972,
+   "in_collections": 100.0,
+   "resource_class": 4
+  },
+  "id": {
+   "name": "Indonesian",
+   "n": 131,
+   "stranded": 25,
+   "share": 19.083969465648856,
+   "in_collections": 93.12977099236642,
+   "resource_class": 3
+  },
+  "is": {
+   "name": "Icelandic",
+   "n": 74,
+   "stranded": 12,
+   "share": 16.216216216216218,
+   "in_collections": 100.0,
+   "resource_class": 2
+  },
+  "it": {
+   "name": "Italian",
+   "n": 180,
+   "stranded": 24,
+   "share": 13.333333333333334,
+   "in_collections": 82.77777777777777,
+   "resource_class": 4
+  },
+  "ka": {
+   "name": "Georgian",
+   "n": 70,
+   "stranded": 14,
+   "share": 20.0,
+   "in_collections": 100.0,
+   "resource_class": 3
+  },
+  "kn": {
+   "name": "Kannada",
+   "n": 80,
+   "stranded": 9,
+   "share": 11.25,
+   "in_collections": 96.25,
+   "resource_class": 1
+  },
+  "lt": {
+   "name": "Lithuanian",
+   "n": 93,
+   "stranded": 19,
+   "share": 20.43010752688172,
+   "in_collections": 98.9247311827957,
+   "resource_class": 3
+  },
+  "lv": {
+   "name": "Latvian",
+   "n": 82,
+   "stranded": 19,
+   "share": 23.170731707317074,
+   "in_collections": 100.0,
+   "resource_class": 3
+  },
+  "mk": {
+   "name": "Macedonian",
+   "n": 71,
+   "stranded": 12,
+   "share": 16.901408450704224,
+   "in_collections": 98.59154929577464,
+   "resource_class": 1
+  },
+  "mr": {
+   "name": "Marathi",
+   "n": 101,
+   "stranded": 16,
+   "share": 15.841584158415841,
+   "in_collections": 95.04950495049505,
+   "resource_class": 2
+  },
+  "ms": {
+   "name": "Malay",
+   "n": 78,
+   "stranded": 7,
+   "share": 8.974358974358974,
+   "in_collections": 94.87179487179488,
+   "resource_class": 3
+  },
+  "ne": {
+   "name": "Nepali",
+   "n": 82,
+   "stranded": 13,
+   "share": 15.853658536585366,
+   "in_collections": 98.78048780487805,
+   "resource_class": 1
+  },
+  "nl": {
+   "name": "Dutch",
+   "n": 160,
+   "stranded": 23,
+   "share": 14.375,
+   "in_collections": 88.125,
+   "resource_class": 4
+  },
+  "or": {
+   "name": "Oriya",
+   "n": 66,
+   "stranded": 14,
+   "share": 21.21212121212121,
+   "in_collections": 96.96969696969697,
+   "resource_class": 1
+  },
+  "pl": {
+   "name": "Polish",
+   "n": 140,
+   "stranded": 21,
+   "share": 15.0,
+   "in_collections": 92.14285714285714,
+   "resource_class": 4
+  },
+  "pt": {
+   "name": "Portuguese",
+   "n": 213,
+   "stranded": 28,
+   "share": 13.145539906103286,
+   "in_collections": 70.4225352112676,
+   "resource_class": 4
+  },
+  "ro": {
+   "name": "Romanian",
+   "n": 116,
+   "stranded": 20,
+   "share": 17.24137931034483,
+   "in_collections": 93.96551724137932,
+   "resource_class": 3
+  },
+  "ru": {
+   "name": "Russian",
+   "n": 180,
+   "stranded": 23,
+   "share": 12.777777777777779,
+   "in_collections": 77.77777777777777,
+   "resource_class": 4
+  },
+  "sk": {
+   "name": "Slovak",
+   "n": 89,
+   "stranded": 17,
+   "share": 19.10112359550562,
+   "in_collections": 100.0,
+   "resource_class": 3
+  },
+  "sl": {
+   "name": "Slovenian",
+   "n": 88,
+   "stranded": 19,
+   "share": 21.59090909090909,
+   "in_collections": 100.0,
+   "resource_class": 3
+  },
+  "sq": {
+   "name": "Albanian",
+   "n": 72,
+   "stranded": 9,
+   "share": 12.5,
+   "in_collections": 98.61111111111111,
+   "resource_class": 1
+  },
+  "sr": {
+   "name": "Serbian",
+   "n": 81,
+   "stranded": 13,
+   "share": 16.049382716049383,
+   "in_collections": 100.0,
+   "resource_class": 4
+  },
+  "sv": {
+   "name": "Swedish",
+   "n": 114,
+   "stranded": 17,
+   "share": 14.912280701754385,
+   "in_collections": 95.6140350877193,
+   "resource_class": 4
+  },
+  "sw": {
+   "name": "Swahili",
+   "n": 95,
+   "stranded": 20,
+   "share": 21.05263157894737,
+   "in_collections": 100.0,
+   "resource_class": 2
+  },
+  "te": {
+   "name": "Telugu",
+   "n": 104,
+   "stranded": 14,
+   "share": 13.461538461538462,
+   "in_collections": 95.1923076923077,
+   "resource_class": 1
+  },
+  "th": {
+   "name": "Thai",
+   "n": 106,
+   "stranded": 19,
+   "share": 17.92452830188679,
+   "in_collections": 97.16981132075472,
+   "resource_class": 3
+  },
+  "tr": {
+   "name": "Turkish",
+   "n": 124,
+   "stranded": 18,
+   "share": 14.516129032258064,
+   "in_collections": 91.93548387096774,
+   "resource_class": 4
+  },
+  "uk": {
+   "name": "Ukrainian",
+   "n": 101,
+   "stranded": 16,
+   "share": 15.841584158415841,
+   "in_collections": 96.03960396039604,
+   "resource_class": 3
+  },
+  "ur": {
+   "name": "Urdu",
+   "n": 105,
+   "stranded": 18,
+   "share": 17.142857142857142,
+   "in_collections": 96.19047619047619,
+   "resource_class": 3
+  },
+  "uz": {
+   "name": "Uzbek",
+   "n": 65,
+   "stranded": 11,
+   "share": 16.923076923076923,
+   "in_collections": 95.38461538461539,
+   "resource_class": 3
+  },
+  "af": {
+   "name": "Afrikaans",
+   "n": 63,
+   "stranded": 12,
+   "share": 19.047619047619047,
+   "in_collections": 95.23809523809524,
+   "resource_class": 3
+  },
+  "am": {
+   "name": "Amharic",
+   "n": 66,
+   "stranded": 10,
+   "share": 15.151515151515152,
+   "in_collections": 98.48484848484848,
+   "resource_class": 2
+  },
+  "be": {
+   "name": "Belarusian",
+   "n": 56,
+   "stranded": 10,
+   "share": 17.857142857142858,
+   "in_collections": 100.0,
+   "resource_class": 3
+  },
+  "cy": {
+   "name": "Welsh",
+   "n": 55,
+   "stranded": 11,
+   "share": 20.0,
+   "in_collections": 100.0,
+   "resource_class": 1
+  },
+  "eo": {
+   "name": "Esperanto",
+   "n": 51,
+   "stranded": 10,
+   "share": 19.607843137254903,
+   "in_collections": 100.0,
+   "resource_class": 1
+  },
+  "eu": {
+   "name": "Basque",
+   "n": 79,
+   "stranded": 14,
+   "share": 17.72151898734177,
+   "in_collections": 98.73417721518987,
+   "resource_class": 4
+  },
+  "ga": {
+   "name": "Irish",
+   "n": 59,
+   "stranded": 9,
+   "share": 15.254237288135593,
+   "in_collections": 100.0,
+   "resource_class": 2
+  },
+  "gu": {
+   "name": "Gujarati",
+   "n": 81,
+   "stranded": 11,
+   "share": 13.580246913580247,
+   "in_collections": 98.76543209876543,
+   "resource_class": 1
+  },
+  "ha": {
+   "name": "Hausa",
+   "n": 60,
+   "stranded": 10,
+   "share": 16.666666666666668,
+   "in_collections": 98.33333333333333,
+   "resource_class": 2
+  },
+  "hy": {
+   "name": "Armenian",
+   "n": 61,
+   "stranded": 6,
+   "share": 9.836065573770492,
+   "in_collections": 98.36065573770492,
+   "resource_class": 1
+  },
+  "ig": {
+   "name": "Igbo",
+   "n": 57,
+   "stranded": 13,
+   "share": 22.80701754385965,
+   "in_collections": 100.0,
+   "resource_class": 1
+  },
+  "kk": {
+   "name": "Kazakh",
+   "n": 64,
+   "stranded": 11,
+   "share": 17.1875,
+   "in_collections": 96.875,
+   "resource_class": 3
+  },
+  "km": {
+   "name": "Khmer",
+   "n": 50,
+   "stranded": 7,
+   "share": 14.0,
+   "in_collections": 94.0,
+   "resource_class": 1
+  },
+  "ko": {
+   "name": "Korean",
+   "n": 161,
+   "stranded": 20,
+   "share": 12.422360248447205,
+   "in_collections": 74.53416149068323,
+   "resource_class": 4
+  },
+  "ku": {
+   "name": "Kurdish",
+   "n": 57,
+   "stranded": 10,
+   "share": 17.54385964912281,
+   "in_collections": 96.49122807017544,
+   "resource_class": 0
+  },
+  "ky": {
+   "name": "Kirghiz",
+   "n": 56,
+   "stranded": 12,
+   "share": 21.428571428571427,
+   "in_collections": 98.21428571428571,
+   "resource_class": 1
+  },
+  "la": {
+   "name": "Latin",
+   "n": 54,
+   "stranded": 3,
+   "share": 5.555555555555555,
+   "in_collections": 83.33333333333333,
+   "resource_class": 3
+  },
+  "ml": {
+   "name": "Malayalam",
+   "n": 93,
+   "stranded": 16,
+   "share": 17.204301075268816,
+   "in_collections": 97.84946236559139,
+   "resource_class": 1
+  },
+  "mn": {
+   "name": "Mongolian",
+   "n": 56,
+   "stranded": 14,
+   "share": 25.0,
+   "in_collections": 100.0,
+   "resource_class": 1
+  },
+  "mt": {
+   "name": "Maltese",
+   "n": 57,
+   "stranded": 14,
+   "share": 24.56140350877193,
+   "in_collections": 98.24561403508773,
+   "resource_class": 2
+  },
+  "my": {
+   "name": "Burmese",
+   "n": 57,
+   "stranded": 9,
+   "share": 15.789473684210526,
+   "in_collections": 96.49122807017544,
+   "resource_class": 1
+  },
+  "no": {
+   "name": "Norwegian",
+   "n": 50,
+   "stranded": 7,
+   "share": 14.0,
+   "in_collections": 100.0,
+   "resource_class": 1
+  },
+  "pa": {
+   "name": "Panjabi",
+   "n": 72,
+   "stranded": 10,
+   "share": 13.88888888888889,
+   "in_collections": 98.61111111111111,
+   "resource_class": 2
+  },
+  "ps": {
+   "name": "Pushto",
+   "n": 55,
+   "stranded": 13,
+   "share": 23.636363636363637,
+   "in_collections": 100.0,
+   "resource_class": 1
+  },
+  "si": {
+   "name": "Sinhala",
+   "n": 56,
+   "stranded": 7,
+   "share": 12.5,
+   "in_collections": 100.0,
+   "resource_class": 0
+  },
+  "ta": {
+   "name": "Tamil",
+   "n": 103,
+   "stranded": 18,
+   "share": 17.475728155339805,
+   "in_collections": 97.0873786407767,
+   "resource_class": 3
+  },
+  "vi": {
+   "name": "Vietnamese",
+   "n": 147,
+   "stranded": 24,
+   "share": 16.3265306122449,
+   "in_collections": 78.2312925170068,
+   "resource_class": 4
+  },
+  "yo": {
+   "name": "Yoruba",
+   "n": 68,
+   "stranded": 15,
+   "share": 22.058823529411764,
+   "in_collections": 100.0,
+   "resource_class": 2
+  },
+  "as": {
+   "name": "Assamese",
+   "n": 63,
+   "stranded": 14,
+   "share": 22.22222222222222,
+   "in_collections": 98.41269841269842,
+   "resource_class": 1
+  }
+ },
+ "langs_summary": {
+  "languages": 80,
+  "unknown_class": [],
+  "spearman": 0.5723333622552457,
+  "p": 2.9152792993229563e-08,
+  "class5": [
+   "English",
+   "Chinese",
+   "Japanese",
+   "Arabic",
+   "German",
+   "Spanish",
+   "French"
+  ],
+  "class5_median": 11.73913043478261,
+  "others_median": 16.666666666666668,
+  "class5_collections": 64.2156862745098,
+  "others_collections": 97.77777777777777,
+  "over_90": 64,
+  "mw": 0.0002056178424954636,
+  "english_lowest": "English"
+ },
+ "logit_plain_errors": [
+  4.11,
+  2.44,
+  6.92
+ ],
+ "logit_cutoffs": {
+  "2": [
+   642,
+   3.09,
+   1.69,
+   5.63
+  ],
+  "5": [
+   269,
+   3.63,
+   1.81,
+   7.27
+  ],
+  "10": [
+   202,
+   4.11,
+   1.89,
+   8.91
+  ],
+  "20": [
+   136,
+   5.9,
+   2.42,
+   14.4
+  ],
+  "50": [
+   74,
+   4.69,
+   1.24,
+   17.82
+  ]
+ },
+ "one_version": {
+  "ratio": [
+   2.62,
+   1.31,
+   5.22
+  ],
+  "stranded": [
+   "bigscience/xP3",
+   "fsicoli/common_voice_22_0",
+   "bigscience/xP3all",
+   "bigscience/xP3mt",
+   "fsicoli/common_voice_15_0",
+   "fsicoli/common_voice_17_0",
+   "joelniklaus/Multi_Legal_Pile",
+   "joelniklaus/MultiLegalPile_Wikipedia_Filtered",
+   "fsicoli/common_voice_16_0",
+   "joelniklaus/MultiLegalPileWikipediaFiltered",
+   "bigxho15/xP3mt",
+   "fsicoli/common_voice_19_0"
+  ],
+  "ten": [
+   21,
+   192
+  ]
+ },
+ "popular_by_year": {
+  "2022": [
+   80,
+   363
+  ],
+  "2023": [
+   68,
+   583
+  ],
+  "2024": [
+   20,
+   1020
+  ],
+  "2025": [
+   8,
+   1899
+  ],
+  "2026": [
+   2,
+   4466
+  ]
+ },
+ "ten_by_year": {
+  "2022": [
+   [
+    16,
+    39,
+    41.0,
+    27.1,
+    56.6
+   ],
+   [
+    43,
+    215,
+    20.0,
+    15.2,
+    25.9
+   ]
+  ],
+  "2023": [
+   [
+    9,
+    21,
+    42.9,
+    24.5,
+    63.5
+   ],
+   [
+    30,
+    196,
+    15.3,
+    10.9,
+    21.0
+   ]
+  ],
+  "2024": [
+   [
+    4,
+    38,
+    10.5,
+    4.2,
+    24.1
+   ],
+   [
+    7,
+    400,
+    1.8,
+    0.9,
+    3.6
+   ]
+  ],
+  "2025": [
+   [
+    1,
+    43,
+    2.3,
+    0.4,
+    12.1
+   ],
+   [
+    4,
+    631,
+    0.6,
+    0.2,
+    1.6
+   ]
+  ],
+  "2026": [
+   [
+    1,
+    61,
+    1.6,
+    0.3,
+    8.7
+   ],
+   [
+    0,
+    1626,
+    0.0,
+    0.0,
+    0.2
+   ]
+  ]
+ },
+ "logit": {
+  "owners": 2204,
+  "n": 3270,
+  "events": 115,
+  "events_2026": 1,
+  "both": 199,
+  "ten": 202,
+  "rows": {
+   "10 or more languages": [
+    4.11,
+    1.89,
+    8.91
+   ],
+   "log10 of popularity rank": [
+    1.76,
+    1.03,
+    3.02
+   ],
+   "created 2023": [
+    0.74,
+    0.43,
+    1.27
+   ],
+   "created 2024": [
+    0.08,
+    0.04,
+    0.18
+   ],
+   "created 2025": [
+    0.03,
+    0.01,
+    0.07
+   ],
+   "created 2026": [
+    0.0,
+    0.0,
+    0.02
+   ]
+  }
+ },
+ "fixes": {
+  "readable": 177,
+  "waiting": 37,
+  "median_days": 651,
+  "over_year": 33,
+  "works": 27,
+  "fails": 10
+ },
+ "models": {
+  "named": 110,
+  "links": 3551
+ },
+ "readme": [
+  59,
+  162
+ ],
+ "repairs_found": {
+  "by_title": 166,
+  "looked_at": 1124,
+  "without_title": 1124,
+  "by_old_version": 34
+ },
+ "repaired": {
+  "population": 1296,
+  "history_cut": 339,
+  "opens_today": 200,
+  "histories": 1290,
+  "repaired": 200,
+  "share": [
+   15.503875968992247,
+   13.63142798258921,
+   17.581171766870074
+  ],
+  "by_two_maintainers": 127,
+  "maintainers_after_release": 12,
+  "by_owner": 22,
+  "year_before": 35,
+  "year_after": 31,
+  "earlier": 132,
+  "after_release": 33,
+  "busiest_day": [
+   "2024-01-04",
+   49
+  ],
+  "stranded_same_age": 163,
+  "likes": [
+   30,
+   53.0,
+   3.464469540245094e-05
+  ],
+  "owner_sets": [
+   2,
+   4.0,
+   8.80296498725168e-06
+  ],
+  "downloads": [
+   11636,
+   20203.5,
+   0.00017652695931793112
+  ],
+  "ten_languages": [
+   27,
+   163,
+   23,
+   200,
+   0.17158176640122735
+  ],
+  "links_paper": [
+   89,
+   163,
+   118,
+   200,
+   0.45570636288056954
+  ]
+ },
+ "repairs_by_quarter": {
+  "2023Q1": [
+   0,
+   2
+  ],
+  "2023Q2": [
+   0,
+   2
+  ],
+  "2023Q3": [
+   0,
+   0
+  ],
+  "2023Q4": [
+   3,
+   7
+  ],
+  "2024Q1": [
+   78,
+   11
+  ],
+  "2024Q2": [
+   11,
+   15
+  ],
+  "2024Q3": [
+   15,
+   2
+  ],
+  "2024Q4": [
+   0,
+   4
+  ],
+  "2025Q1": [
+   2,
+   3
+  ],
+  "2025Q2": [
+   6,
+   4
+  ],
+  "2025Q3": [
+   6,
+   10
+  ],
+  "2025Q4": [
+   1,
+   3
+  ],
+  "2026Q1": [
+   4,
+   1
+  ],
+  "2026Q2": [
+   1,
+   5
+  ],
+  "2026Q3": [
+   0,
+   1
+  ],
+  "2026Q4": [
+   0,
+   1
+  ]
+ },
+ "repairs_before_2023": 2,
+ "no_own_data": 32,
+ "no_own_data_copy": 23,
+ "by_year_langs": {
+  "2022": {
+   "ten": [
+    16,
+    39
+   ],
+   "other": [
+    43,
+    215
+   ],
+   "english_only": [
+    39,
+    190
+   ]
+  },
+  "2023": {
+   "ten": [
+    9,
+    21
+   ],
+   "other": [
+    30,
+    196
+   ],
+   "english_only": [
+    20,
+    156
+   ]
+  },
+  "2024": {
+   "ten": [
+    4,
+    38
+   ],
+   "other": [
+    7,
+    400
+   ],
+   "english_only": [
+    6,
+    332
+   ]
+  },
+  "2025": {
+   "ten": [
+    1,
+    43
+   ],
+   "other": [
+    4,
+    631
+   ],
+   "english_only": [
+    3,
+    501
+   ]
+  },
+  "2026": {
+   "ten": [
+    1,
+    61
+   ],
+   "other": [
+    0,
+    1626
+   ],
+   "english_only": [
+    0,
+    1158
+   ]
+  }
+ },
+ "within_year": {
+  "observed": 31,
+  "expected": 14.1,
+  "p": 8.58516987820365e-07
+ },
+ "old_only": {
+  "English only": [
+   59,
+   346,
+   17.1,
+   13.5,
+   21.4
+  ],
+  "One other language": [
+   6,
+   34,
+   17.6,
+   8.3,
+   33.5
+  ],
+  "2-9 languages": [
+   8,
+   31,
+   25.8,
+   13.7,
+   43.2
+  ],
+  "10 or more": [
+   25,
+   60,
+   41.7,
+   30.1,
+   54.3
+  ]
+ },
+ "rank_bands": [
+  21,
+  26,
+  17,
+  13,
+  12,
+  15,
+  18,
+  28,
+  18,
+  14
+ ],
+ "own_files": {
+  "tested": 70,
+  "opened": 44,
+  "by_type": {
+   "arrow": [
+    1,
+    1
+   ],
+   "binary": [
+    0,
+    2
+   ],
+   "csv": [
+    1,
+    1
+   ],
+   "json": [
+    22,
+    23
+   ],
+   "media": [
+    4,
+    7
+   ],
+   "other": [
+    0,
+    3
+   ],
+   "parquet": [
+    6,
+    6
+   ],
+   "tar.gz": [
+    0,
+    6
+   ],
+   "text": [
+    0,
+    1
+   ],
+   "webdataset": [
+    2,
+    8
+   ],
+   "zip": [
+    8,
+    12
+   ]
+  }
+ },
+ "models_max": 471,
+ "whole_hub_repair": {
+  "tested": 284,
+  "counts": {
+   "before_all": 138,
+   "before_some": 158,
+   "after_all": 188,
+   "after_some": 203,
+   "script": 81,
+   "script_address": 31,
+   "script_reachable": 50
+  },
+  "labelled_tested": 159,
+  "labelled_counts": {
+   "before_all": 154,
+   "before_some": 157,
+   "after_all": 158,
+   "after_some": 158,
+   "script": 1,
+   "script_address": 0,
+   "script_reachable": 0
+  },
+  "shares": {
+   "before_all": [
+    38.513,
+    33.675,
+    45.682
+   ],
+   "before_some": [
+    46.206,
+    40.528,
+    53.524
+   ],
+   "after_all": [
+    63.529,
+    56.574,
+    70.174
+   ],
+   "after_some": [
+    67.863,
+    60.802,
+    74.253
+   ],
+   "script": [
+    32.137,
+    25.739,
+    39.171
+   ],
+   "script_address": [
+    11.637,
+    7.998,
+    17.961
+   ],
+   "script_reachable": [
+    22.364,
+    16.934,
+    29.319
+   ]
+  }
+ },
+ "two_losses": {
+  "files": [
+   52.268,
+   45.674,
+   59.061
+  ],
+  "script": [
+   47.732,
+   41.004,
+   54.38
+  ],
+  "files_before": [
+   46.366,
+   39.503,
+   56.774
+  ],
+  "files_after": [
+   94.228,
+   85.966,
+   96.547
+  ],
+  "script_before": [
+   29.914,
+   24.207,
+   39.963
+  ],
+  "script_after": [
+   29.914,
+   24.19,
+   39.927
+  ],
+  "copy_only": [
+   14.278,
+   11.815,
+   19.528
+  ],
+  "counts": {
+   "random": [
+    155,
+    284
+   ],
+   "labelled": [
+    32,
+    159
+   ]
+  },
+  "popular": [
+   32,
+   182
+  ],
+  "dead": [
+   7.158,
+   4.517,
+   12.944
+  ]
+ },
+ "rules_only": {
+  "popular": 95,
+  "hub": [
+   48.326,
+   42.19,
+   55.508
+  ],
+  "read_all": 64,
+  "auto_all": 60,
+  "read": 96
+ },
+ "groups_opened": {
+  "datasets": 156,
+  "tested": 1534,
+  "passed": 1449,
+  "not_first": 2
+ },
+ "popular_levels": {
+  "all": {
+   "n": 178,
+   "before_all": 75,
+   "before_some": 118,
+   "after_all": 148,
+   "after_some": 171,
+   "script": 6,
+   "script_address": 4,
+   "script_reachable": 4
+  },
+  "ten": {
+   "n": 31,
+   "before_all": 8,
+   "before_some": 23,
+   "after_all": 24,
+   "after_some": 31,
+   "script": 0,
+   "script_address": 0,
+   "script_reachable": 0
+  },
+  "other": {
+   "n": 147,
+   "before_all": 67,
+   "before_some": 95,
+   "after_all": 124,
+   "after_some": 140,
+   "script": 6,
+   "script_address": 4,
+   "script_reachable": 4
+  },
+  "copy_all": 65,
+  "fix": 10,
+  "copy_some": 38,
+  "fix_some": 5,
+  "own_all": 73,
+  "own_some": 21,
+  "own_read": 96,
+  "own_tested": 103
+ },
+ "script_only": {
+  "sample": {
+   "other library": 15,
+   "address works": 33,
+   "no data named": 6,
+   "user had to provide the data": 13,
+   "address dead": 13,
+   "other dataset on the Hub": 4
+  },
+  "popular": {
+   "no data named": 1,
+   "address works": 4,
+   "address dead": 1
+  }
+ },
+ "models_left": {
+  "labelled": 27694,
+  "transformers": 21580,
+  "stranded": 11963,
+  "tf": 8541,
+  "jax": 3442,
+  "both": 20,
+  "restricted": 70,
+  "downloads": 263315,
+  "over100": 232,
+  "median": 3,
+  "median_current": 141,
+  "changed": 84,
+  "owners": 3592,
+  "top3": 3973,
+  "keras": 7743,
+  "keras_all": 7991,
+  "other": 4220,
+  "other_all": 13589,
+  "keras_tf": 7743,
+  "current": 9617,
+  "no_language": 11496,
+  "before_release": 11884,
+  "changed_before_ones": 5,
+  "tool_share_without_top3": 79.24906132665832,
+  "top": [
+   19348,
+   18809,
+   16436
+  ]
+ },
+ "models_by_year": {
+  "2022": [
+   1069,
+   2496
+  ],
+  "2023": [
+   4457,
+   1279
+  ],
+  "2024": [
+   1667,
+   379
+  ],
+  "2025": [
+   493,
+   36
+  ],
+  "2026": [
+   57,
+   30
+  ]
+ },
+ "models_logit": {
+  "keras tool": [
+   100.82,
+   55.23,
+   184.05
+  ],
+  "ten languages": [
+   0.15,
+   0.04,
+   0.55
+  ]
+ },
+ "models_logit_without_top3": {
+  "keras tool": [
+   82.98,
+   47.9,
+   143.77
+  ],
+  "ten languages": [
+   0.34,
+   0.16,
+   0.72
+  ]
+ },
+ "models_logit_with_language": {
+  "n": 5830,
+  "keras tool": [
+   16.73,
+   7.3,
+   38.34
+  ],
+  "ten languages": [
+   0.61,
+   0.29,
+   1.26
+  ]
+ },
+ "models_test": {
+  "tested": 300,
+  "opens": 0,
+  "no_weights": 297,
+  "genuine": 300,
+  "supported": 296,
+  "known_type": 297
+ },
+ "models_truth": {
+  "compared": 54,
+  "tf": 34,
+  "jax": 20,
+  "identical": 50,
+  "numbers": 806316979,
+  "tables": 5420,
+  "types": 13,
+  "all_tables": 36,
+  "extra_tables": 14,
+  "models": 46
+ },
+ "models_rebuild": {
+  "checked": 300,
+  "complete": 295,
+  "ci": [
+   98.3,
+   96.2,
+   99.3
+  ],
+  "types": 28,
+  "left": [
+   [
+    "account_01470/bert-finetuned-joint_intent_slots_ubb_endava",
+    "bert",
+    [
+     "embeddings.word_embeddings.weight"
+    ],
+    ""
+   ],
+   [
+    "account_01645/gemma-3-1b-pt-flax",
+    "tpu_gemma3",
+    [],
+    "ValueError: The checkpoint you are trying to load has model type `tpu_"
+   ],
+   [
+    "account_01878/cbad",
+    "roberta",
+    [
+     "lm_head.bias",
+     "lm_head.dense.weight"
+    ],
+    ""
+   ],
+   [
+    "account_03422/clip-spanish",
+    "hybrid-clip",
+    [],
+    "ValueError: The checkpoint you are trying to load has model type `hybr"
+   ],
+   [
+    "account_00075/gsoc-wav2vec2-xlsr-53",
+    null,
+    [],
+    "ValueError: Unrecognized model in vasudevgupta/gsoc-wav2vec2-xlsr-53. "
+   ]
+  ]
+ },
+ "models_run": {
+  "tried": 30,
+  "runs": 30,
+  "types": 22,
+  "mb": [
+   15,
+   1262
+  ],
+  "missing": [
+   "decode_head.batch_norm.num_batches_tracked",
+   "esm.rotary_emb.inv_freq"
+  ],
+  "failed": []
+ },
+ "models_types_first": {
+  "models": 108,
+  "types": 59,
+  "right": 104,
+  "types_right": 56,
+  "numbers": 177876500,
+  "not_right": [
+   [
+    "VisionTextDualEncoder",
+    "VisionTextDualEncoderModel-vit-bert",
+    176,
+    [],
+    null
+   ],
+   [
+    "ConvBert",
+    "ConvBertForTokenClassification",
+    10,
+    [],
+    null
+   ],
+   [
+    "VisionEncoderDecoder",
+    "VisionEncoderDecoderModel-vit-gpt2",
+    39,
+    [],
+    null
+   ],
+   [
+    "ConvBert",
+    "ConvBertForMaskedLM",
+    10,
+    [],
+    null
+   ]
+  ]
+ },
+ "models_types_now": {
+  "models": 108,
+  "types": 59,
+  "right": 108,
+  "types_right": 59,
+  "numbers": 178060642,
+  "not_right": []
+ },
+ "models_repaired_after": {
+  "looked_at": 63,
+  "gained": [
+   "account_06641/t5-small-finetuned-news",
+   "account_02395/whisper-medium-komixv2"
+  ],
+  "unclear": [
+   "account_04952/roberta_jan_128_ncc"
+  ]
+ },
+ "together": {
+  "stranded": 18202.03183919667,
+  "lo": 17534.097178897766,
+  "hi": 19193.838127070558,
+  "share": 86.4,
+  "share_lo": 84.5,
+  "share_hi": 87.4
+ },
+ "same_data": {
+  "with_copy": 190,
+  "covered": [
+   0.667,
+   0.749,
+   0.749,
+   0.75,
+   0.778,
+   0.82,
+   0.833,
+   0.862,
+   0.875,
+   0.916
+  ],
+  "by_rule": 55,
+  "none": 123,
+  "same": 45,
+  "changed": 13,
+  "regrouped": 5,
+  "different": 1,
+  "not_compared": 3,
+  "exact": 39,
+  "script_only": 85,
+  "compared": 64
+ },
+ "three_files": {
+  "datasets": 94,
+  "done": 67,
+  "all_open": 53,
+  "some_open": 13,
+  "none": [
+   "rsi/PixelsPointsPolygons"
+  ],
+  "missing": [
+   "KakologArchives/KakologArchives",
+   "Narsil/image_dummy",
+   "jherng/xd-violence",
+   "zeio/batch",
+   "MLCommons/ml_spoken_words",
+   "EleutherAI/proof-pile-2",
+   "helenlu/ade20k",
+   "ccdv/cnn_dailymail",
+   "Narsil/asr_dummy",
+   "dell-research-harvard/AmericanStories",
+   "TempoFunk/medium",
+   "KTH/waxholm",
+   "DBD-research-group/BirdSet",
+   "refine-ai/subscene",
+   "InstaDeepAI/plant-genomic-benchmark",
+   "alexanderdann/CTSpine1K",
+   "AI4EPS/quakeflow_nc",
+   "AILab-CVC/SEED-Bench",
+   "TempoFunk/small",
+   "jamescalam/unsplash-image-text",
+   "dinggd/50salads",
+   "orion-ai-lab/S4A",
+   "EMBO/SourceData",
+   "texturedesign/td01_natural-ground-textures",
+   "AI4EPS/quakeflow_sc",
+   "ymhao/HPDv2",
+   "HUPD/hupd"
+  ],
+  "some": [
+   [
+    "NTU-NLP-sg/xCodeEval",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "hltcoe/megawika",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "liwu/MNBVC",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "fsicoli/common_voice_22_0",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "dalle-mini/YFCC100M_OpenAI_subset",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "bigcode/commitpack",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "molssiai-hub/pubchemqc-b3lyp",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "JCorners/results",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "nyanko7/danbooru2023",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "YongchengYAO/MedVision",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "c3po-ai/edgar-corpus",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "joelniklaus/MultiLegalPileWikipediaFiltered",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "hoskinson-center/proof-pile",
+    [
+     2,
+     3
+    ]
+   ]
+  ]
+ },
+ "copies": {
+  "checked": 377,
+  "by_eye": 79,
+  "popular": [
+   65,
+   80
+  ],
+  "random": [
+   134,
+   152
+  ],
+  "labelled": [
+   154,
+   154
+  ],
+  "rows_stated": 94,
+  "rows_equal": 85,
+  "rows_incomplete": 4,
+  "rows_outdated": 5
+ },
+ "read_100": {
+  "tested": 148,
+  "ok": 147,
+  "full_hundred": 110,
+  "short": 22,
+  "media": 15
+ },
+ "same_partial": {
+  "compared": 26,
+  "all_rows": 26,
+  "same": 20,
+  "changed": 6,
+  "marked": 19
+ },
+ "reports": {
+  "found": 248,
+  "relevant": 165,
+  "projects": 100,
+  "issues": 73,
+  "open_issues": 32,
+  "broke": {
+   "data_library": 26,
+   "tutorial": 29,
+   "training": 22,
+   "evaluation": 74,
+   "unclear": 2,
+   "tests": 5,
+   "application": 6,
+   "other": 1
+  },
+  "response": {
+   "none_yet": 39,
+   "other_dataset": 30,
+   "old_version": 32,
+   "converted_copy": 23,
+   "direct_files": 29,
+   "other": 4,
+   "own_conversion": 2,
+   "removed": 6
+  },
+  "largest": 36,
+  "since_oct": 44
+ }
+}

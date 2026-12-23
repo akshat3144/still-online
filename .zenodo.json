@@ -1,0 +1,23 @@
+{
+  "title": "Data and code for \"Still Online, No Longer Loading\"",
+  "upload_type": "dataset",
+  "version": "1.0",
+  "creators": [
+    {
+      "name": "Gupta, Akshat",
+      "affiliation": "Plaksha University",
+      "orcid": "0009-0005-9682-979X"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "description": "<p>Code and data for a study of AI datasets and models on the Hugging Face Hub that no longer load after two software updates. The repository holds a snapshot of the Hub of 22 December 2026, the results of all tests, a list of 182 popular datasets that no longer load, with a tested way to open each one where one was found, and all programs. Two small programs open a stranded dataset or convert a stranded model. Names of account owners who made repairs, uploaded models or wrote reports are replaced by codes.</p><p>Data: CC BY 4.0, with the exceptions named in LICENSE-DATA.md. Code: MIT License.</p>",
+  "keywords": [
+    "Digital preservation",
+    "Software obsolescence",
+    "Format migration",
+    "Data repositories",
+    "AI datasets",
+    "Pre-trained models"
+  ]
+}

@@ -1,0 +1,1 @@
+{"checked": "2026-12-22, second try", "WNLI": "works", "CC100": "works", "STSB": "HTTP 403, no valid certificate", "IWSLT2017": "HTTP 403", "CoNLL2000Chunking": "HTTP 404", "IWSLT2016": "HTTP 404", "WikiText2": "HTTP 301 without a usable new address", "WikiText103": "HTTP 301 without a usable new address"}

@@ -1,0 +1,1 @@
+{"webis/tldr-17 2": {"proposal": 2, "title": "Upload reddit-3.8million-corpus-webis-tldr-17.parquet", "created": "2022-12-22", "files": 2, "subsets": ["default"], "rows": {"note": "load_dataset_builder opens it with one Parquet file; its table of contents gives 3,848,330 rows and 11 columns"}, "opens": true}}

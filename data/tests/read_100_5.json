@@ -1,0 +1,1 @@
+[{"id": "bigscience/xP3all", "route": "Opens", "kind": "json", "file": "hf://datasets/bigscience/xP3all/tw/*.jsonl", "rows": 100, "seconds": 18}, {"id": "molssiai-hub/pubchemqc-b3lyp", "route": "Opens", "error": "too slow (more than 330 seconds)", "seconds": 330}]

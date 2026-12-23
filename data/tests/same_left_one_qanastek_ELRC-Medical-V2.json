@@ -1,0 +1,1 @@
+[{"id": "qanastek/ELRC-Medical-V2", "type": "csv", "own_files": 23, "copy_files": 23, "file": "csv/en-da.csv", "mb": 4.4, "rows": 100, "rows_found": 1.0, "values_covered": 1.0, "compared_with": 13242, "copy_files_read": 1, "examples": ["en-da/train/0000.parquet"], "s": 20}]

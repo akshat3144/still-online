@@ -1,0 +1,1 @@
+[{"id": "vesteinn/swe-nerc", "type": "csv", "own_files": 1, "copy_files": 1, "error": "HfHubHTTPError: (Request ID: Root=1-6b2aabee-5f3ad62d7ee806243d103ede;0bb74837-0155-4f77-b3c1-350c7a630c54) 429 Too Many Requests: you have reached your 'api' rate limit. Retry after 228 seconds (0/500 requests remai", "s": 31}]

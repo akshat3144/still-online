@@ -1,0 +1,338 @@
+{
+ "osv5m/osv5m": [
+  "all",
+  "the tables name every picture by its number"
+ ],
+ "hltcoe/megawika": [
+  "all",
+  "only tables hold data; the pictures belong to the README"
+ ],
+ "fsicoli/common_voice_15_0": [
+  "all",
+  "the transcripts name the sounds (60 of 60 in three languages); some archives are empty in the dataset itself"
+ ],
+ "fsicoli/common_voice_16_0": [
+  "all",
+  "the transcripts name the sounds; some archives are empty in the dataset itself"
+ ],
+ "fsicoli/common_voice_17_0": [
+  "all",
+  "the transcripts name the sounds (60 of 60 in three languages); some archives are empty in the dataset itself"
+ ],
+ "fsicoli/common_voice_19_0": [
+  "all",
+  "the transcripts name the sounds"
+ ],
+ "fsicoli/common_voice_22_0": [
+  "all",
+  "the transcripts name the sounds (60 of 60 in three languages); some archives are empty in the dataset itself"
+ ],
+ "mteb/common_voice_21_0": [
+  "all",
+  "the transcripts name the sounds"
+ ],
+ "poloclub/diffusiondb": [
+  "all",
+  "every archive holds a table that names its pictures"
+ ],
+ "songweig/imagenet_sketch": [
+  "all",
+  "the folder of a picture is its label"
+ ],
+ "codeparrot/github-code": [
+  "all",
+  "only the tables hold data; the other file is the query that made them"
+ ],
+ "facebook/wiki_dpr": [
+  "some",
+  "the tables open, but the search index needs the software faiss"
+ ],
+ "JCorners/results": [
+  "all",
+  "only the tables hold data"
+ ],
+ "alabnii/morehopqa": [
+  "all",
+  "only the tables hold data; the pictures belong to the README"
+ ],
+ "Rui6188/50States10K_Sample": [
+  "all",
+  "the folder of a picture is its label"
+ ],
+ "faridlab/deepaction_v1": [
+  "all",
+  "folder and file name tell the source of a video, and a table holds the prompts"
+ ],
+ "jxu124/OpenX-Embodiment": [
+  "none",
+  "the archives hold Python pickle files, which run code when they are opened"
+ ],
+ "animelover/danbooru2022": [
+  "all",
+  "every picture has a text file of the same name"
+ ],
+ "animelover/princess-connect-images": [
+  "all",
+  "every picture has a text file of the same name"
+ ],
+ "minwoosun/CholecSeg8k": [
+  "all",
+  "pictures and their masks, linked by name"
+ ],
+ "Birchlabs/wds-dataset-viewer-test": [
+  "all",
+  "pictures only, by design"
+ ],
+ "miracl/miracl": [
+  "some",
+  "the script adds the passages from a second dataset of the same owner"
+ ],
+ "legacy-datasets/wikipedia": [
+  "some",
+  "six languages are stored, the script built the others from an address that no longer has them"
+ ],
+ "patriziobellan/PET": [
+  "some",
+  "one subset is stored, the others come from another website"
+ ],
+ "YongchengYAO/MedVision": [
+  "some",
+  "the plans open, the medical pictures come from elsewhere or need their own software"
+ ],
+ "KTH/waxholm": [
+  "all",
+  "every recording is also stored as WAV; the transcripts are text files of the same name"
+ ],
+ "DBD-research-group/BirdSet": [
+  "all",
+  "the data is in a second branch of the dataset; tables name the sound files in the archives"
+ ],
+ "MLCommons/ml_spoken_words": [
+  "all",
+  "sounds and tables open; the other files hold a single number"
+ ],
+ "EleutherAI/proof-pile-2": [
+  "all",
+  "every data file opens; the other file belongs to a tokenizer"
+ ],
+ "allenai/peS2o": [
+  "all",
+  "only tables hold data; the pictures belong to the README"
+ ],
+ "liwu/MNBVC": [
+  "all",
+  "every data format opens; one group of tables failed the test only because its first rows hold nothing but pictures, and it was opened by hand"
+ ],
+ "rsi/PixelsPointsPolygons": [
+  "some",
+  "the annotations open, the prepared inputs are Python pickle files"
+ ],
+ "togethercomputer/RedPajama-Data-V2": [
+  "some",
+  "only a sample is stored on the Hub, the rest is at an address of the owner"
+ ],
+ "alexanderdann/CTSpine1K": [
+  "all",
+  "all 1,005 scans and labels are in the standard NIfTI format, which the current library supports"
+ ],
+ "AILab-CVC/SEED-Bench": [
+  "some",
+  "questions and pictures open; the videos are in an archive cut into 32 pieces"
+ ],
+ "hf-internal-testing/fixtures-captioning": [
+  "all",
+  "pictures only, by design"
+ ],
+ "AI4EPS/quakeflow_sc": [
+  "all",
+  "the yearly files open; the small file only holds links to them"
+ ],
+ "AI4EPS/quakeflow_nc": [
+  "all",
+  "a yearly file opens; the small files only hold links to them"
+ ],
+ "jhu-clsp/bernice-pretrain-data": [
+  "all",
+  "one monthly file is empty in the dataset itself"
+ ],
+ "artpods56/EcclesialSchematisms": [
+  "all",
+  "the table names 537 pictures, which are stored; the other pictures have no labels yet"
+ ],
+ "faztasia/baby-anime": [
+  "all",
+  "every picture has a text file of the same name"
+ ],
+ "St4n/my_datasets": [
+  "all",
+  "the table names the sounds"
+ ],
+ "Khalsuu/filipino_dataset_script": [
+  "all",
+  "the tables name the sounds"
+ ],
+ "BAAI/TACO": [
+  "all",
+  "both stored forms open, tables and Arrow files"
+ ],
+ "jherng/xd-violence": [
+  "all",
+  "the videos open and the lists name them; the features are plain NumPy arrays"
+ ],
+ "TempoFunk/small": [
+  "all",
+  "plain NumPy arrays, each with a JSON file of the same number"
+ ],
+ "monster-monash/Pedestrian": [
+  "all",
+  "plain NumPy arrays and tables"
+ ],
+ "texturedesign/td01_natural-ground-textures": [
+  "some",
+  "small PNG versions open; the large pictures are JPEG XL files, which need extra software"
+ ],
+ "andreped/IBDColEpi": [
+  "some",
+  "the annotations are TIFF pictures; the microscope scans are in a format that needs its own software"
+ ],
+ "ahmetkasif/fishlens": [
+  "all",
+  "a table in every archive names the pictures"
+ ],
+ "Forrest2018/toy_semiconductor_chip": [
+  "all",
+  "the table names every picture"
+ ],
+ "InstaDeepAI/plant-genomic-benchmark": [
+  "all",
+  "FASTA text files with the labels in the title lines, which the current library supports"
+ ],
+ "jg583/NSynth": [
+  "all",
+  "one kind of table; the first 100 rows were read, the test of every part was too slow"
+ ],
+ "EMBO/SourceData": [
+  "all",
+  "every table that the script delivers opens; the other files are pictures for another task and backups of a database"
+ ],
+ "HUPD/hupd": [
+  "all",
+  "every yearly archive opens; the largest file only packs the same archives together"
+ ],
+ "Tiger14n/mdxbot": [
+  "some",
+  "sounds and tables open; most of the bytes are weights of models, not data"
+ ],
+ "deepmind/pg19": [
+  "none",
+  "only lists of file names are stored; the books are at another address"
+ ],
+ "ccdv/cnn_dailymail": [
+  "some",
+  "all articles are stored; the division into three parts comes from lists on GitHub"
+ ],
+ "severo/LILA": [
+  "some",
+  "the tables are stored; the pictures are on the website of the project"
+ ],
+ "jamescalam/unsplash-image-text": [
+  "some",
+  "the pictures are stored; their descriptions come from another website"
+ ],
+ "severo/winogavil": [
+  "all",
+  "a copy of another dataset with the same two files"
+ ],
+ "Narsil/image_dummy": [
+  "all",
+  "three pictures, by design; the script gives nothing but the files"
+ ],
+ "Narsil/asr_dummy": [
+  "all",
+  "four sounds, by design; the script gives nothing but the files"
+ ],
+ "taesiri/GamePhysics_Grand_Theft_Auto_V": [
+  "all",
+  "videos only, all with the same label"
+ ],
+ "epishchik/SRGD": [
+  "all",
+  "the same pictures in four sizes, linked by folder and number; 29 of 37 kinds of archive were opened, all without a problem"
+ ],
+ "galilai-group/mpi3d-realistic": [
+  "none",
+  "the only picture belongs to the README; the script takes the data from another dataset"
+ ],
+ "nyanko7/danbooru2023": [
+  "all",
+  "the file name is the number of the picture in the table; all eight groups opened in two runs"
+ ],
+ "bofenghuang/stt-pseudo-labeled-whisper-large-v3-multilingual": [
+  "all",
+  "the tables name the sounds in the archives; one archive of each source was tested"
+ ],
+ "joelniklaus/Multi_Legal_Pile": [
+  "some",
+  "part of the text comes from other datasets of the same author"
+ ],
+ "language-and-voice-lab/althingi_asr": [
+  "all",
+  "the tables name the sounds; the other files are lists of archive names"
+ ],
+ "UniqueData/generated-vietnamese-passeports-dataset": [
+  "all",
+  "the table names every picture"
+ ],
+ "HuggingFaceM4/pascal_voc": [
+  "all",
+  "pictures and their descriptions have the same file name"
+ ],
+ "helenlu/ade20k": [
+  "all",
+  "the table names every picture in the archives"
+ ],
+ "HuggingFaceM4/Caltech-101": [
+  "some",
+  "the pictures open and their folder is the label; the outlines are MATLAB files, which need extra software"
+ ],
+ "cannlytics/cannabis_results": [
+  "all",
+  "tables only, in 36 folders by state; all eight that were tested opened"
+ ],
+ "axiong/pmc_oa": [
+  "all",
+  "the tables name the pictures; a slice of the archive's index holds as many of these names as expected (112 against 110)"
+ ],
+ "csebuetnlp/CrossSum": [
+  "all",
+  "one archive for each pair of languages; the three largest and eight random ones open with real rows. The test had stumbled over one of 209 bytes whose three files are empty"
+ ],
+ "tau/scrolls": [
+  "all",
+  "the other addresses are only home pages; every subset is stored"
+ ],
+ "tau/zero_scrolls": [
+  "all",
+  "the other addresses are only home pages; every subset is stored"
+ ],
+ "flexthink/ljspeech": [
+  "all",
+  "the script reads three tables from another dataset of the same owner; tables with the same names are stored here, with the sounds"
+ ],
+ "peixian/rtGender": [
+  "all",
+  "all tables that the script reads from the archive at Stanford are also stored here"
+ ],
+ "mosaicml/long_context_eval": [
+  "all",
+  "the other addresses only name the origin; all three subsets are stored"
+ ],
+ "hf-internal-testing/fixtures_image_utils": [
+  "all",
+  "test pictures, by design; the script gives nothing but the files"
+ ],
+ "alkzar90/NIH-Chest-X-ray-dataset": [
+  "all",
+  "the tables name every picture; the pictures without a name are small test copies"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "arize-ai/beer_reviews_label_drift_neutral": [
+  "recoded",
+  "label: word turned into a number"
+ ],
+ "arize-ai/beer_reviews_label_drift_neg": [
+  "recoded",
+  "label: word turned into a number"
+ ],
+ "mstz/diamonds": [
+  "recoded",
+  "three words turned into numbers or cleaned"
+ ],
+ "mideind/icelandic-error-corpus-IceEC": [
+  "recoded",
+  "detailed error types turned into groups"
+ ],
+ "dcassine/trevor": [
+  "recoded",
+  "one yes/no field reversed, a language number added"
+ ],
+ "ErickP/wiki": [
+  "recoded",
+  "list of topics turned into a number"
+ ],
+ "hkust-nlp/felm": [
+  "other file",
+  "the script reads a second stored file, data.zip, which names the sources in other words; with that file, all 847 rows agree"
+ ],
+ "Hello-SimpleAI/HC3": [
+  "recoded",
+  "running number added"
+ ],
+ "ought/raft": [
+  "recoded",
+  "empty label added for the unlabelled test part"
+ ],
+ "thunlp/docred": [
+  "recoded",
+  "names of the relations added"
+ ],
+ "Elite35P-Server/EliteVoiceProject": [
+  "recoded",
+  "file name replaced by a path on the Hub's own computer"
+ ],
+ "demelin/moral_stories": [
+  "recoded",
+  "empty fields filled with 'not specified'"
+ ],
+ "MMInstruction/M3IT-80": [
+  "other file",
+  "the pictures are in a second file"
+ ],
+ "McGill-NLP/feedbackQA": [
+  "other file",
+  "the answers are in a second file"
+ ],
+ "PlanTL-GOB-ES/sts-es": [
+  "different",
+  "the stored files hold only codes"
+ ],
+ "miracl/miracl": [
+  "other file",
+  "the passages are in a second dataset"
+ ],
+ "NTU-NLP-sg/xCodeEval": [
+  "other file",
+  "descriptions and tests of the problems are in a second file"
+ ],
+ "EMBO/SourceData": [
+  "recoded",
+  "labels: words turned into numbers"
+ ],
+ "kenjiqq/imagereward-evaluation": [
+  "recoded",
+  "the copy holds dead paths instead of the pictures"
+ ],
+ "hltcoe/megawika": [
+  "recoded",
+  "the script stores the nested parse trees as text"
+ ],
+ "codeparrot/github-code": [
+  "recoded",
+  "programming language worked out from the file name"
+ ],
+ "MMInstruction/M3IT": [
+  "other file",
+  "the instructions are in a second file"
+ ]
+}

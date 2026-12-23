@@ -1,0 +1,1 @@
+[{"id": "EMBO/SourceData", "own": "token_classification/v_1.0.0/ner/test.jsonl", "copies": ["default/test/0000.parquet"], "rows": 100, "matched": 100, "seen": 500, "fields": {"labels": {"differs": 98, "elsewhere": 2}, "tag_mask": {"elsewhere": 100}, "text": {"equal": 100}, "words": {"equal": 100}}, "group": "unmarked"}]

@@ -1,0 +1,53 @@
+# Rule: everything is private unless it is on this list. New files are ignored until somebody allows them here.
+# The private part (paper, LaTeX, drafts, notes, check sheets, PDFs of other papers, raw data with account names) is in research/.
+
+# ---------------------------------------------------------------------------------------------------------------
+# 1. Ignore everything, then allow the public part
+# ---------------------------------------------------------------------------------------------------------------
+/*
+!/.gitignore
+!/.zenodo.json
+!/README.md
+!/LICENSE
+!/LICENSE-DATA.md
+!/requirements.txt
+!/analysis/
+!/data/
+!/results/
+!/scripts/
+!/tools/
+
+# ---------------------------------------------------------------------------------------------------------------
+# 2. Second safety net: never in a public folder either
+# ---------------------------------------------------------------------------------------------------------------
+# the paper
+*.tex
+*.bib
+*.cls
+*.bst
+*.docx
+*.xlsx
+*.pdf
+# files that can be made again
+/analysis/figures/
+# credentials
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+hf_token*
+*.token
+# caches, logs, editor files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/

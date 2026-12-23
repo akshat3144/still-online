@@ -1,0 +1,13 @@
+# Brings the list of stranded popular datasets up to date: (1) five complete backup copies that the first check had missed, because it read only the first page of long file lists, (2) labelled datasets that turned out to hold a loading script (popular_labelled_checked.json), with the results of their tests (popular_new_tests.json).
+import csv,json,os,sys,glob; sys.path.insert(0,"paper"); sys.stdout.reconfigure(encoding="utf-8"); from languages import languages; import gzip
+D="data/"; J=lambda f:json.load(gzip.open(D+f,"rt",encoding="utf-8") if f.endswith(".gz") else open(D+f,encoding="utf-8")); src="results/older/popular_177_rescue_list.csv" if os.path.exists("results/older/popular_177_rescue_list.csv") else "results/popular_177_rescue_list.csv"; R=list(csv.DictReader(open(src,encoding="utf-8-sig"))); K=list(R[0]); by={r["dataset"]:r for r in R}; X={x["id"]:(k,x) for k,x in enumerate(J("top_list.json.gz"),1)}
+P={r["id"]:r for f in glob.glob(D+"tests/recheck_copies_[0-9].json") for r in json.load(open(f,encoding="utf-8"))}; T=J("popular_new_tests.json") if os.path.exists(D+"popular_new_tests.json") else {}
+for i,r in P.items():
+    if r.get("files") and not r.get("partial_files") and r.get("opens") and by[i]["status"].startswith(("Opens from","No ready","Only a partial")): by[i].update(status="Full backup copy opens",how_to_open=r["command"] if r.get("command") else f'load_dataset("parquet", data_files="hf://datasets/{i}@refs%2Fconvert%2Fparquet/<part>/*.parquet")',files_tested_of_3=""); print("now a complete copy:",i)
+NF=J("popular_new_facts.json") if os.path.exists(D+"popular_new_facts.json") else {}
+for i,t in T.items():
+    k,x=X[i]; by[i]=dict(dataset=i,rank=k,downloads_30_days=x["downloads"],likes=x["likes"],created=x["createdAt"][:10],last_changed=x["lastModified"][:10],languages="",result_real_library=t["real"],status=t["status"],how_to_open=t.get("how","").replace("( ","(").replace(", )",")"),also_has_working_fix=f"refs/pr/{t['fix']}" if t.get("fix") and t["status"].startswith("Full") else "",models_naming_it=NF.get(i,{}).get("models",""),files_tested_of_3="/".join(map(str,t["three_files"])) if t.get("three_files") and t["status"].startswith("Opens from") else ""); print("added:",i,t["status"])
+for i,r in by.items(): r["languages"]=len(languages(X[i][1]["tags"]))   # one code per language
+O=sorted(by.values(),key=lambda r:int(r["rank"])); w=csv.DictWriter(open("results/popular_rescue_list.csv","w",encoding="utf-8-sig",newline=""),K); w.writeheader(); w.writerows(O)
+if src.startswith("results/popular"): os.replace(src,"results/older/popular_177_rescue_list.csv")
+import collections; print(len(O),dict(collections.Counter(r["status"] for r in O)))

@@ -1,0 +1,250 @@
+{
+ "KakologArchives/KakologArchives": [
+  "complete",
+  "the list of the script names 174,183 files in 89 folders; random ones were requested, and all that answered are stored; the second subset is a sample of them"
+ ],
+ "Dangindev/viet-cultural-vqa": [
+  "complete",
+  "one subset; its three parts are stored"
+ ],
+ "hltcoe/megawika": [
+  "complete",
+  "the languages come from a list in the dataset itself, with one folder for each"
+ ],
+ "liwu/MNBVC": [
+  "complete",
+  "all files that the list of the script names are stored (5,172 names checked)"
+ ],
+ "codeparrot/github-code": [
+  "complete",
+  "the subsets are filters by language and licence on the same files"
+ ],
+ "codeparrot/github-code-clean": [
+  "complete",
+  "the subsets are filters by language and licence on the same files"
+ ],
+ "poloclub/diffusiondb": [
+  "complete",
+  "the subsets are ranges and random draws of the same 16,000 archives, all stored"
+ ],
+ "alkzar90/NIH-Chest-X-ray-dataset": [
+  "complete",
+  "two tasks on the same files"
+ ],
+ "MLCommons/ml_spoken_words": [
+  "complete",
+  "all 50 languages are stored in both sound formats"
+ ],
+ "MMInstruction/M3IT": [
+  "missing",
+  "one training file that the script names (coco-goi, version of 7 October 2023) is not stored"
+ ],
+ "dell-research-harvard/AmericanStories": [
+  "complete",
+  "one archive for every year in the script"
+ ],
+ "jinmang2/ucf_crime": [
+  "complete",
+  "the event subsets are lists over the same archives"
+ ],
+ "JCorners/results": [
+  "missing",
+  "the list that the script reads is gone, and 8,709 of the 54,804 files in the dataset's own list are not stored"
+ ],
+ "eloukas/edgar-corpus": [
+  "complete",
+  "one folder for each of the 28 years"
+ ],
+ "c3po-ai/edgar-corpus": [
+  "complete",
+  "one folder for each of the 28 years"
+ ],
+ "alabnii/morehopqa": [
+  "complete",
+  "one file for each of the two subsets"
+ ],
+ "DBD-research-group/BirdSet": [
+  "complete",
+  "the data is in the branch \"data\"; all 484 archives that the script names are stored there, and the largest file of each of the 22 groups opens"
+ ],
+ "clips/mqa": [
+  "complete",
+  "all 39 languages are stored in both kinds"
+ ],
+ "jg583/NSynth": [
+  "complete",
+  "289,205, 12,678 and 4,096 sounds are stored, all 305,979 of the collection"
+ ],
+ "pile-of-law/pile-of-law": [
+  "complete",
+  "every file that the script names is stored"
+ ],
+ "joelniklaus/MultiLegalPile_Wikipedia_Filtered": [
+  "complete",
+  "all single subsets are stored; the others join them"
+ ],
+ "joelniklaus/MultiLegalPileWikipediaFiltered": [
+  "complete",
+  "all single subsets are stored; the others join them"
+ ],
+ "alexanderdann/CTSpine1K": [
+  "complete",
+  "two views of the same scans"
+ ],
+ "AI4EPS/quakeflow_nc": [
+  "complete",
+  "the subsets are views of the same yearly files"
+ ],
+ "AI4EPS/quakeflow_sc": [
+  "complete",
+  "the subsets are views of the same yearly files"
+ ],
+ "graelo/wikipedia": [
+  "complete",
+  "329 languages are stored for both dates"
+ ],
+ "philipphager/baidu-ultr_uva-mlm-ctr": [
+  "complete",
+  "all 40 parts and the validation file are stored"
+ ],
+ "dinggd/50salads": [
+  "complete",
+  "five ways to divide the same videos; the lists are in the archive"
+ ],
+ "orion-ai-lab/S4A": [
+  "complete",
+  "all regions and years of the script are stored"
+ ],
+ "Babelscape/SREDFM": [
+  "complete",
+  "one subset joins all languages, which are stored"
+ ],
+ "peixian/rtGender": [
+  "complete",
+  "every file that the script names is stored"
+ ],
+ "unicamp-dl/quati": [
+  "complete",
+  "every file that the script names is stored"
+ ],
+ "epishchik/SRGD": [
+  "complete",
+  "one folder for every game; two subsets join them"
+ ],
+ "spacemanidol/ESCI-product-dataset": [
+  "complete",
+  "every file that the script names is stored"
+ ],
+ "spacemanidol/ESCI-product-search-us": [
+  "complete",
+  "every file that the script names is stored"
+ ],
+ "animelover/danbooru2022": [
+  "complete",
+  "three ways to prepare the same archives"
+ ],
+ "animelover/princess-connect-images": [
+  "complete",
+  "three ways to prepare the same archives"
+ ],
+ "St4n/my_datasets": [
+  "complete",
+  "the two archives are the ones inside the archive that the script names"
+ ],
+ "bigbio/bc5cdr": [
+  "complete",
+  "two forms of the same archive"
+ ],
+ "HuggingFaceM4/pascal_voc": [
+  "complete",
+  "seven tasks on the same two archives"
+ ],
+ "hobeter/JJQA": [
+  "complete",
+  "one file for each subset"
+ ],
+ "castorini/msmarco_v2_doc_doc2query-t5_expansions": [
+  "complete",
+  "one file, stored"
+ ],
+ "fsicoli/common_voice_15_0": [
+  "missing",
+  "15 sound archives of Chinese (zh-CN) that the list of the script names are not stored; the large one that is stored may hold their sounds, but this was not checked"
+ ],
+ "fsicoli/common_voice_16_0": [
+  "missing",
+  "one of the Cantonese sound archives is not stored, and others are empty although their texts are there"
+ ],
+ "mteb/common_voice_21_0": [
+  "complete",
+  "sound archives and texts of all 133 languages are stored; only five archives of parts without any row are missing"
+ ],
+ "fsicoli/common_voice_22_0": [
+  "complete",
+  "all 137 languages of the script's list are stored"
+ ],
+ "fsicoli/common_voice_17_0": [
+  "missing",
+  "two of 123 languages are not stored (Amharic and Slovak)"
+ ],
+ "fsicoli/common_voice_19_0": [
+  "missing",
+  "one of 129 languages is not stored (Swedish)"
+ ],
+ "cschell/xr-motion-dataset-catalogue": [
+  "missing",
+  "one of eight collections is not stored"
+ ],
+ "zeio/batch": [
+  "missing",
+  "the sound of the subset spoken is in another dataset"
+ ],
+ "crystina-z/no-nonself-mrtydi-corpus": [
+  "missing",
+  "four of eleven languages are not stored"
+ ],
+ "minnnnn/test_11_07_6": [
+  "missing",
+  "two of three subsets are not stored"
+ ],
+ "axiong/pmc_oa": [
+  "complete",
+  "the subset demo is a small sample of the main table (its pictures are named there at the expected rate)"
+ ],
+ "bofenghuang/stt-pseudo-labeled-whisper-large-v3-multilingual": [
+  "missing",
+  "the list of subsets that the script reads is not stored, so nobody can tell whether everything is there"
+ ],
+ "TempoFunk/small": [
+  "missing",
+  "25 of the 6,868 videos in the list of the script are not stored"
+ ],
+ "LLVM-AD/maplm_v1_5": [
+  "missing",
+  "the pictures of 2,850 of the 7,536 scenes for training are not stored"
+ ],
+ "Khalsuu/filipino_dataset_script": [
+  "complete",
+  "the archive has another name than in the script; it holds the tables of both parts and the sound for all 4,073 rows"
+ ],
+ "HUPD/hupd": [
+  "complete",
+  "the script reads a table of patent applications, not of files; the archives of all years from 2004 to 2018 are stored"
+ ],
+ "rkstgr/mtg-jamendo": [
+  "complete",
+  "the script reads a table with descriptions of the tracks, not of files; all 222 sound archives that it names are stored"
+ ],
+ "faztasia/baby-anime": [
+  "complete",
+  "the script asks the Hub for the list of files; all 5,000 texts have their picture"
+ ],
+ "wennnny/Boat_dataset": [
+  "complete",
+  "the script gives the pictures only as names, and both of its tables are stored; the other file holds the names of the classes"
+ ],
+ "zhuchi76/Boat_dataset": [
+  "complete",
+  "the tables and the archive with the pictures are stored; the other file holds the names of the classes"
+ ]
+}

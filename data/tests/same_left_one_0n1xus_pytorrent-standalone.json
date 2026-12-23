@@ -1,0 +1,1 @@
+[{"id": "0n1xus/pytorrent-standalone", "type": "json", "own_files": 1, "copy_files": 1, "file": "data.jsonl", "mb": 79.8, "rows": 100, "rows_found": 1.0, "values_covered": 1.0, "compared_with": 116103, "copy_files_read": 1, "examples": ["default/train/0000.parquet"], "s": 121}]

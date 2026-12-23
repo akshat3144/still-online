@@ -1,0 +1,1 @@
+[{"id": "nlphuji/fairface_val_padding_125", "type": "csv", "own_files": 1, "copy_files": 1, "file": "fairface_labeled_val.csv", "mb": 0.5, "rows": 100, "rows_found": 1.0, "values_covered": 1.0, "compared_with": 2000, "copy_files_read": 1, "examples": ["TEST/test/0000.parquet"], "s": 52}]

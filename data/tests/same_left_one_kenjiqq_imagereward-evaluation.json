@@ -1,0 +1,1 @@
+[{"id": "kenjiqq/imagereward-evaluation", "type": "json", "own_files": 1, "copy_files": 1, "file": "test.json", "mb": 0.3, "rows": 100, "rows_found": 1.0, "values_covered": 1.0, "compared_with": 466, "copy_files_read": 1, "examples": ["default/test/0000.parquet"], "s": 141}]

@@ -1,0 +1,1 @@
+[{"id": "sagot/lefff_morpho", "type": "json", "own_files": 1, "copy_files": 1, "file": "lefff_morpho-3.5.json", "mb": 96.1, "rows": 100, "rows_found": 0.83, "values_covered": 1.0, "compared_with": 562000, "copy_files_read": 1, "examples": ["default/test/0000.parquet"], "s": 135}]

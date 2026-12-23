@@ -1,0 +1,1 @@
+[{"id": "wmt/wikititles", "own": "data/v3/wikititles-v3.bn-hi.tsv.gz", "copies": ["bn-hi/train/0000.parquet"], "rows": 100, "matched": 100, "seen": 500, "fields": {"translation.bn": {"elsewhere": 100}, "translation.hi": {"elsewhere": 100}}, "group": "unmarked"}]

@@ -1,0 +1,1 @@
+[{"id": "alexanderdann/CTSpine1K", "command": "load_dataset(\"niftifolder\", data_files=\"hf://datasets/alexanderdann/CTSpine1K/raw_data/labels/MSD-T10/*.nii.gz\")", "ok": true, "fields": ["nifti"], "example": "{'path': 'hf://datasets/alexanderdann/CTSpine1K/raw_data/labels/MSD-T10/liver_0_", "seconds": 8}]

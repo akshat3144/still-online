@@ -1,0 +1,1 @@
+[{"id": "PlanTL-GOB-ES/sts-es", "type": "csv", "own_files": 3, "copy_files": 3, "file": "hashed_dataset/hashed_test.tsv", "mb": 0.0, "rows": 100, "rows_found": 0.0, "values_covered": 0.0, "compared_with": 1552, "copy_files_read": 3, "examples": ["STS/test/0000.parquet", "STS/train/0000.parquet"], "s": 39}]

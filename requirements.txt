@@ -1,0 +1,20 @@
+# analysis/ (numbers and figures)
+numpy
+scipy
+scikit-learn
+matplotlib
+
+# tools/reopen_dataset.py
+datasets>=4.0
+huggingface_hub
+requests
+
+# tools/reopen_model.py
+torch
+transformers>=5.0
+safetensors
+h5py
+
+# scripts/ (collecting and testing)
+pyarrow
+PyYAML

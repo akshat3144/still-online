@@ -1,0 +1,1 @@
+[{"id": "nlphuji/flickr30k", "type": "csv", "own_files": 1, "copy_files": 9, "file": "flickr_annotations_30k.csv", "mb": 12.9, "rows": 100, "rows_found": 1.0, "values_covered": 1.0, "compared_with": 3800, "copy_files_read": 1, "examples": ["TEST/test/0000.parquet"], "s": 57}]
